@@ -1,1 +1,1 @@
-# My-Jenkins-Gradle-Maven-Master-Client-Architecture-project
+# Jenkins-Gradle-Maven-Master-Client-Architecture-project
